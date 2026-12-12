@@ -413,12 +413,12 @@ ninja.data = [{
           section: "News",},{id: "news-returned-to-rothenberg-wealth-strategies-as-a-machine-learning-research-intern-taking-a-lightgbm-model-i-trained-to-an-unattended-production-service",
           title: 'Returned to Rothenberg Wealth Strategies as a Machine Learning Research Intern, taking a...',
           description: "",
-          section: "News",},{id: "news-my-first-author-paper-what-does-self-supervision-add-to-engineered-features-for-stellar-light-curves-was-accepted-at-the-ml4ps-workshop-neurips-2026-arxiv-project-page",
+          section: "News",},{id: "news-my-first-author-paper-what-does-self-supervision-add-to-engineered-features-for-stellar-light-curves-was-accepted-at-the-machine-learning-and-the-physical-sciences-ml4ps-workshop-co-located-with-neurips-2026-arxiv-project-page",
           title: 'My first-author paper, What does self-supervision add to engineered features for stellar light...',
           description: "",
           section: "News",},{id: "projects-self-supervised-learning-on-stellar-light-curves",
           title: 'Self-Supervised Learning on Stellar Light Curves',
-          description: "First-author paper, ML4PS @ NeurIPS 2026. A self-supervised encoder pre-trained on unlabelled TESS light curves adds to engineered features on 7 of 10 tasks.",
+          description: "First-author paper, ML4PS workshop, co-located with NeurIPS 2026. A self-supervised encoder pre-trained on unlabelled TESS light curves adds to engineered features on 7 of 10 tasks.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/0_stellar_ssl/";
             },},{id: "projects-katago-llm-llm-post-training-amp-edge-deployment",
